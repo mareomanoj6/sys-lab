@@ -1,0 +1,11 @@
+// Sample input program
+int main() {
+    int a = 10;
+    float b = 20.5; /* multi-line
+                       comment */
+    if (a <= b) {
+        a++;
+    }
+    return 0;
+}
+
